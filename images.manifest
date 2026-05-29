@@ -1,0 +1,15 @@
+websrv/bare-html:1
+websrv/php:8.5
+websrv/yii2-basic:1
+websrv/yii3:1
+websrv/laravel11:1
+websrv/laravel12:1
+websrv/django:3.13
+websrv/fastapi:3.13
+websrv/vue2-vite:1
+websrv/vue2-vite-router:1
+websrv/vue3-vite:1
+websrv/vue3-vite-router:1
+websrv/vue3-vite-router-pinia:1
+websrv/react-vite:1
+websrv/react-vite-router:1
